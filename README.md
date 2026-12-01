@@ -1,56 +1,27 @@
-# Hi, I'm Giuseppe Maglione 👋
+# Giuseppe Maglione
 
-Computer Science student at the **University of L'Aquila**, interested in
-**backend and software development**.
+I'm a Computer Science student at the **University of L'Aquila**. I'm interested in backend development, especially how application logic and relational databases work together. I'm open to backend and software development internships or junior roles in L'Aquila or remotely.
 
-I enjoy working on application logic, object-oriented programming and
-relational database design, turning concepts studied at university into
-practical software projects.
+[Portfolio](https://titangra16.github.io/) · [LinkedIn](https://www.linkedin.com/in/giuseppe-maglione-cs)
 
-## 🛠️ Core skills
+## Backend and database projects
 
-* **Java** — OOP, interfaces, lambda expressions and application logic
-* **SQL / MySQL** — ER modeling, relational schemas, queries, views and constraints
-* **Git & GitHub** — version control and repository workflows
+### [FitSlot](https://github.com/TitanGra16/Progetto_Agile) · PHP, MySQL, PHPUnit
 
-**Additional foundations:** C and C++
+My university Agile team is building an application for sports centre staff and members. I implemented the flow that lets reception staff record a payment, from the database schema to the PHP service and controller. I also wrote unit and integration tests for it.
 
-## 🚀 Featured projects
+[Payment service](https://github.com/TitanGra16/Progetto_Agile/blob/Main/src/Service/PagamentoService.php) · [Integration tests](https://github.com/TitanGra16/Progetto_Agile/blob/Main/tests/Integration/PagamentoServiceIntegrationTest.php)
 
-### 🗄️ [Delivery Database](https://github.com/TitanGra16/delivery-database-project)
+### [Delivery Database](https://github.com/TitanGra16/delivery-database-project) · SQL, MySQL
 
-University team project covering requirements analysis, ER modeling,
-relational database design and MySQL implementation.
+For a team project on restaurant deliveries, I worked on the entity–relationship model, the physical schema and SQL views. I wrote queries to generate the menu, calculate an order's total and estimated preparation time, and count active orders by status.
 
-**My main contribution:** conceptual ER model, physical schema,
-SQL views and selected queries.
+[Database schema](https://github.com/TitanGra16/delivery-database-project/blob/Main/sql/01_schema/create_tables.sql)
 
-### 📐 [Simplex Tutor](https://github.com/TitanGra16/simplex-tutor)
+## Algorithms and Java
 
-Educational application inspired by my university Operations Research course,
-created after studying and applying the Simplex method manually.
+- **[Simplex Tutor](https://github.com/TitanGra16/simplex-tutor)** — After solving linear programming problems by hand in my Operations Research course, I built a JavaScript tool that shows each pivot using exact fractions. For two-variable problems, you can also follow the solution on a graph.
+- **[Thompson construction](https://github.com/TitanGra16/NFA_Thompson)** — A visual tool for my Compilers course. Enter a regular expression and step through the construction of its ε-NFA, one fragment at a time.
+- **[Tic-Tac-Toe in Java](https://github.com/TitanGra16/Tic-Tac-Toe-Java)** — I used this project to practise object-oriented design. The console and Swing interfaces share the same game rules.
 
-### ☕ [Tic-Tac-Toe Java](https://github.com/TitanGra16/Tic-Tac-Toe-Java)
-
-Java project focused on object-oriented programming, game logic and modular design.
-
-## 🤖 AI-assisted development
-
-I use AI tools as learning and development assistants for debugging,
-refactoring, code review and exploring alternative solutions.
-
-When AI assistance is substantial, I document it in the relevant repository
-and focus on understanding and testing the code I integrate.
-
-## 🎯 Current goal
-
-Looking to grow as a **backend / software developer**, especially with
-**Java and relational databases**.
-
-Open to internship and junior opportunities in **L'Aquila or remote**.
-
-## 📫 Links
-
-* [Portfolio](https://titangra16.github.io)
-* [GitHub](https://github.com/TitanGra16)
-* [LinkedIn](https://www.linkedin.com/in/giuseppe-maglione-cs)
+Where AI tools played a substantial role, I document how I used them in the project README.
