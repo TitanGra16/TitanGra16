@@ -1,27 +1,36 @@
-# Giuseppe Maglione
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/TitanGra16/TitanGra16/Main/profile/header-compact.svg">
+  <img src="./profile/header.svg" width="100%" alt="Giuseppe Maglione — Backend development and relational databases">
+</picture>
 
-I'm a Computer Science student at the **University of L'Aquila**. I'm interested in backend development, especially how application logic and relational databases work together. I'm open to backend and software development internships or junior roles in L'Aquila or remotely.
+I study **Computer Science at the University of L'Aquila**. I like working on the rules behind an application, from how a payment is recorded to how a database keeps an order's history.
 
+**Open to internships and junior software development roles** in L'Aquila or remotely.  
 [Portfolio](https://titangra16.github.io/) · [LinkedIn](https://www.linkedin.com/in/giuseppe-maglione-cs)
 
-## Backend and database projects
+## Selected projects
 
-### [FitSlot](https://github.com/TitanGra16/Progetto_Agile) · PHP, MySQL, PHPUnit
+### [FitSlot](https://github.com/TitanGra16/Progetto_Agile) · Sports centre management
 
-My university Agile team is building an application for sports centre staff and members. I implemented the flow that lets reception staff record a payment, from the database schema to the PHP service and controller. I also wrote unit and integration tests for it.
+In our university Agile team, I built the PHP and MySQL flow that lets reception staff record a membership payment. My PHPUnit integration test checks that the agreed price is saved and a second payment for the same membership is rejected.
 
-[Payment service](https://github.com/TitanGra16/Progetto_Agile/blob/Main/src/Service/PagamentoService.php) · [Integration tests](https://github.com/TitanGra16/Progetto_Agile/blob/Main/tests/Integration/PagamentoServiceIntegrationTest.php)
+[Payment service](https://github.com/TitanGra16/Progetto_Agile/blob/Main/src/Service/PagamentoService.php) · [Duplicate-payment test](https://github.com/TitanGra16/Progetto_Agile/blob/Main/tests/Integration/PagamentoServiceIntegrationTest.php)
 
-### [Delivery Database](https://github.com/TitanGra16/delivery-database-project) · SQL, MySQL
+### [Delivery Database](https://github.com/TitanGra16/delivery-database-project) · Relational design
 
-For a team project on restaurant deliveries, I worked on the entity–relationship model, the physical schema and SQL views. I wrote queries to generate the menu, calculate an order's total and estimated preparation time, and count active orders by status.
+How do you keep a restaurant's past orders accurate when menu prices change? Our team stored the price charged on each order line. I worked on the ER model, the MySQL schema and the queries for order totals and preparation times.
 
-[Database schema](https://github.com/TitanGra16/delivery-database-project/blob/Main/sql/01_schema/create_tables.sql)
+[Entity–relationship diagrams](https://github.com/TitanGra16/delivery-database-project#diagrammi) · [SQL schema](https://github.com/TitanGra16/delivery-database-project/blob/Main/sql/01_schema/create_tables.sql)
 
-## Algorithms and Java
+### [Simplex Tutor](https://github.com/TitanGra16/simplex-tutor) · Operations research
 
-- **[Simplex Tutor](https://github.com/TitanGra16/simplex-tutor)** — After solving linear programming problems by hand in my Operations Research course, I built a JavaScript tool that shows each pivot using exact fractions. For two-variable problems, you can also follow the solution on a graph.
-- **[Thompson construction](https://github.com/TitanGra16/NFA_Thompson)** — A visual tool for my Compilers course. Enter a regular expression and step through the construction of its ε-NFA, one fragment at a time.
-- **[Tic-Tac-Toe in Java](https://github.com/TitanGra16/Tic-Tac-Toe-Java)** — I used this project to practise object-oriented design. The console and Swing interfaces share the same game rules.
+After solving linear programs by hand in class, I built a JavaScript tool that shows each pivot using exact fractions. With two variables, you can follow the same steps on a graph.
 
-Where AI tools played a substantial role, I document how I used them in the project README.
+[Try Simplex Tutor](https://titangra16.github.io/simplex-tutor/)
+
+## More from my coursework and practice
+
+- [Thompson construction](https://github.com/TitanGra16/NFA_Thompson) — Turn a regular expression into an ε-NFA and inspect each step.
+- [Tic-Tac-Toe in Java](https://github.com/TitanGra16/Tic-Tac-Toe-Java) — A console game and a Swing interface that share the same game rules.
+
+I document substantial AI assistance in the relevant project READMEs.

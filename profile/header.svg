@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="212" viewBox="0 0 1040 212" role="img" aria-labelledby="title desc">
+  <title id="title">Giuseppe Maglione</title><desc id="desc">Backend development and relational databases. An order links to its order lines in the Delivery Database project.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="0.5" gradientUnits="objectBoundingBox"><stop stop-color="#110e20"/><stop offset="1" stop-color="#271b42"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#594374"/></pattern>
+  </defs>
+  <rect width="1040" height="212" fill="url(#background)" rx="12"/>
+  <rect x="584" y="0" width="456" height="212" fill="url(#grid)" />
+  <g stroke="#c3a2fc" stroke-width="2" fill="none"><path d="M758 91h28q8 0 8 8v22q0 8 8 8h26"/><circle cx="758" cy="91" r="3" fill="#d6bfff"/><path d="m818 129 10-7m-10 7 10 7"/></g>
+  <g font-family="ui-monospace,DejaVu Sans Mono,monospace">
+    <g transform="translate(620 47)"><rect width="138" height="82" rx="8" fill="#21192f" stroke="#70588d"/><path d="M0 37h138" stroke="#584268"/><text x="15" y="25" fill="#f3eaff" font-size="16" font-weight="bold">ORDINE</text><text x="15" y="64" fill="#d4c2ed" font-size="15">id_ordine</text></g>
+    <g transform="translate(829 84)"><rect width="170" height="82" rx="8" fill="#2f2142" stroke="#9272b9"/><path d="M0 37h170" stroke="#6b4c85"/><text x="15" y="25" fill="#f3eaff" font-size="16" font-weight="bold">RIGA_ORDINE</text><text x="15" y="64" fill="#d4c2ed" font-size="15">id_ordine</text></g>
+  </g>
+  <g font-family="system-ui, DejaVu Sans, sans-serif">
+    <text x="41" y="55" fill="#caacf8" font-family="ui-monospace,DejaVu Sans Mono,monospace" font-size="16">@TitanGra16</text>
+    <text x="39" y="123" fill="#faf7ff" font-size="54" font-weight="700" letter-spacing="-2">Giuseppe Maglione</text>
+    <text x="41" y="165" fill="#ded3eb" font-size="22">Backend development &amp; relational databases</text>
+  </g>
+</svg>
