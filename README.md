@@ -16,6 +16,14 @@ I'm a **Computer Science student at the University of L'Aquila**, interested in 
 - **Practices:** Agile team projects, Git and GitHub
 
 ## Selected projects
+### [HAR Privacy Check](https://github.com/TitanGra16/har-privacy-check) · Application security
+
+I built a TypeScript CLI and a reusable GitHub Action to detect sensitive fields
+in HTTP recordings used by Playwright tests. The local Git hook checks the
+staged version of each fixture, and regression tests verify that detected
+values stay out of the report.
+
+[See a failing check and its fix](https://github.com/TitanGra16/har-privacy-check-demo/pull/1)
 
 ### [FitSlot](https://github.com/TitanGra16/Progetto_Agile) · Sports centre management
 `PHP` `MySQL` `JavaScript` `PHPUnit` `GitHub Actions` · University Agile team project (in progress)
