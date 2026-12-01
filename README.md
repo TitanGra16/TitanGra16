@@ -18,11 +18,11 @@ I'm a **Computer Science student at the University of L'Aquila**, interested in 
 ## Selected projects
 
 ### [FitSlot](https://github.com/TitanGra16/Progetto_Agile) · Sports centre management
-`PHP` `MySQL` `PHPUnit` · University Agile team project
+`PHP` `MySQL` `JavaScript` `PHPUnit` `GitHub Actions` · University Agile team project (in progress)
 
-In our university Agile team, I built the PHP and MySQL flow that lets reception staff record a membership payment. My PHPUnit integration test checks that the agreed price is saved and that a second payment for the same membership is rejected.
+A web application for managing a sports centre, built by a four-member Agile team. I worked on the initial project architecture, member registration with duplicate checks, protected storage of medical certificates, the membership catalogue, payment recording, the interface restyling and the CI pipeline. My PHPUnit tests cover business rules such as rejecting a second payment for the same membership. Membership purchases and renewals are currently in review.
 
-[Payment service](https://github.com/TitanGra16/Progetto_Agile/blob/Main/src/Service/PagamentoService.php) · [Duplicate-payment test](https://github.com/TitanGra16/Progetto_Agile/blob/Main/tests/Integration/PagamentoServiceIntegrationTest.php)
+[Payment service](https://github.com/TitanGra16/Progetto_Agile/blob/Main/src/Service/PagamentoService.php) · [Duplicate-payment test](https://github.com/TitanGra16/Progetto_Agile/blob/Main/tests/Integration/PagamentoServiceIntegrationTest.php) · [My pull requests](https://github.com/TitanGra16/Progetto_Agile/pulls?q=is%3Apr+author%3ATitanGra16)
 
 ### [Delivery Database](https://github.com/TitanGra16/delivery-database-project) · Relational design
 `MySQL` `ER modelling` · University team project
