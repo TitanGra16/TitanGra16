@@ -3,34 +3,42 @@
   <img src="./profile/header.svg" width="100%" alt="Giuseppe Maglione — Backend development and relational databases">
 </picture>
 
-I study **Computer Science at the University of L'Aquila**. I like working on the rules behind an application, from how a payment is recorded to how a database keeps an order's history.
+I'm a **Computer Science student at the University of L'Aquila**, interested in backend development and relational databases. I like working on the rules behind an application: how a payment is recorded, and how a database keeps an order's history accurate over time.
 
-**Open to internships and junior software development roles** in L'Aquila or remotely.  
+**Open to internships and junior software development roles** in L'Aquila or remotely.
+
 [Portfolio](https://titangra16.github.io/) · [LinkedIn](https://www.linkedin.com/in/giuseppe-maglione-cs)
+
+## Tech
+
+- **Languages:** PHP, Java, JavaScript, SQL
+- **Data and testing:** MySQL, relational modelling (ER diagrams), PHPUnit
+- **Practices:** Agile team projects, Git and GitHub
 
 ## Selected projects
 
 ### [FitSlot](https://github.com/TitanGra16/Progetto_Agile) · Sports centre management
+`PHP` `MySQL` `PHPUnit` · University Agile team project
 
-In our university Agile team, I built the PHP and MySQL flow that lets reception staff record a membership payment. My PHPUnit integration test checks that the agreed price is saved and a second payment for the same membership is rejected.
+In our university Agile team, I built the PHP and MySQL flow that lets reception staff record a membership payment. My PHPUnit integration test checks that the agreed price is saved and that a second payment for the same membership is rejected.
 
 [Payment service](https://github.com/TitanGra16/Progetto_Agile/blob/Main/src/Service/PagamentoService.php) · [Duplicate-payment test](https://github.com/TitanGra16/Progetto_Agile/blob/Main/tests/Integration/PagamentoServiceIntegrationTest.php)
 
 ### [Delivery Database](https://github.com/TitanGra16/delivery-database-project) · Relational design
+`MySQL` `ER modelling` · University team project
 
 How do you keep a restaurant's past orders accurate when menu prices change? Our team stored the price charged on each order line. I worked on the ER model, the MySQL schema and the queries for order totals and preparation times.
 
 [Entity–relationship diagrams](https://github.com/TitanGra16/delivery-database-project#diagrammi) · [SQL schema](https://github.com/TitanGra16/delivery-database-project/blob/Main/sql/01_schema/create_tables.sql)
 
 ### [Simplex Tutor](https://github.com/TitanGra16/simplex-tutor) · Operations research
+`JavaScript` · Live demo
 
 After solving linear programs by hand in class, I built a JavaScript tool that shows each pivot using exact fractions. With two variables, you can follow the same steps on a graph.
 
 [Try Simplex Tutor](https://titangra16.github.io/simplex-tutor/)
 
-## More from my coursework and practice
+## Other coursework and practice
 
 - [Thompson construction](https://github.com/TitanGra16/NFA_Thompson) — Turn a regular expression into an ε-NFA and inspect each step.
 - [Tic-Tac-Toe in Java](https://github.com/TitanGra16/Tic-Tac-Toe-Java) — A console game and a Swing interface that share the same game rules.
-
-I document substantial AI assistance in the relevant project READMEs.
